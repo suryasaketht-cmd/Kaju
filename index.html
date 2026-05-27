@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaju thinatanu 🌰</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Kaju thinatanu 🌰</div>
+            <div class="nav-links">
+                <a href="cart.html">🛒 View Cart</a>
+                <a href="orders.html">📦 My Orders</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Nature's Finest, Delivered.</h1>
+        <p>Handpicked, authentic, and organic dry fruits.</p>
+    </section>
+
+    <main>
+        <section class="products-grid" id="products-grid">
+            <!-- Products will be populated by JavaScript -->
+        </section>
+
+        <section class="about-us">
+            <h2>Our Promise: From Nature, With Love ❤️</h2>
+            <p>At Kaju thinatanu, we believe that the best foods are the ones that are closest to nature. Our journey begins in the finest farms and orchards, where dedicated local growers cultivate produce using traditional, organic methods. We forge direct partnerships with these farmers, ensuring they receive fair compensation for their hard work and dedication. This ethical approach allows us to bypass middlemen and bring you products that are not only exceptionally fresh but also carry a story of authenticity and care.</p>
+            <p>We strictly avoid artificial preservatives, additives, and flavors. Every product you receive is sun-dried, handpicked, and minimally processed to retain its natural taste, texture, and nutritional value. By choosing us, you're not just buying premium dry fruits; you're supporting sustainable agriculture and empowering local communities who are the true guardians of our land. We are committed to delivering this pure, wholesome goodness directly from the farm to your family's table, ensuring a healthy and delightful experience with every single bite.</p>
+        </section>
+    </main>
+
+    <!-- Description Modal -->
+    <div id="desc-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDescModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <!-- Weight Selection Modal -->
+    <div id="weight-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeWeightModal()">&times;</span>
+            <h2 id="weight-modal-title">Select Weight</h2>
+            <input type="hidden" id="product-id-input" value="">
+            <div class="weight-options">
+                <button class="weight-btn" onclick="selectWeight('500g')">500 grams</button>
+                <button class="weight-btn" onclick="selectWeight('1kg')">1 kg</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
